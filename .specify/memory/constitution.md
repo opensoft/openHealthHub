@@ -1,19 +1,19 @@
 <!--
 Sync impact report (2026-12-13)
-Initial proposal for 1.0.0. No earlier constitution or amendments.
+Initial adoption of 1.0.0. No earlier constitution or amendments.
 Introduces principles I-V, technical boundaries, delivery and governance.
 All five core templates retained unchanged. Project task and plan overrides add
 traceability, gates and mandatory evidence. No local command templates or hooks.
 See AGENTS.md and spec/specs/001-exchange-foundation for the adoption record.
-Owner and ratification date intentionally absent until an actual decision.
+Brett Heap ratified this version on 2026-12-13 under decision A.
 -->
 
 # openHealthHub Constitution
 
-**Proposed version 1.0.0** · Prepared 2026-12-13 · Owner ratification pending.
+**Version 1.0.0** · Ratified by Brett Heap on 2026-12-13.
 
-This draft is the comparison standard for the retrospective. Its publication
-does not record consent. Initial adoption would establish the first major version.
+[Decision A](../../spec/openspec/changes/define-exchange-baseline/owner-ratification.md)
+adopts the principles below. Decision C is limited to the retrospective for 001.
 
 ## Core Principles
 
@@ -82,4 +82,4 @@ clarification. Review each feature against all applicable principles before
 and after design. Record a conflict for resolution before advancing. An
 exception must state its scope and authorizer and cannot grant site access.
 
-**Version** 1.0.0 proposed | **Ratified** Pending | **Last amended** None
+**Version** 1.0.0 | **Ratified** 2026-12-13 | **Last amended** None

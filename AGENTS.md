@@ -51,7 +51,7 @@ Record results separately from the analysis operation. Retain test evidence,
 branch review and admission status. Update the assembly’s component pins in
 one commit. The offline reference feature cannot authorize live activity.
 
-The original 001 work predates these records. See the [pending owner decisions](spec/openspec/changes/define-exchange-baseline/owner-ratification.md).
+The original 001 work predates these records. See the [recorded owner decisions](spec/openspec/changes/define-exchange-baseline/owner-ratification.md).
 Do not use this historical ordering as a precedent. Do not change existing
 clinical routes, access, approvals or deployment settings as part of the
 documentation workflow.

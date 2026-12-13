@@ -51,10 +51,10 @@ Do not point these tests at live sites. No route change is implied by an assembl
 
 ## Spec Kit and OpenSpec
 
-[Constitution proposal](.specify/memory/constitution.md) · [Feature 001](spec/specs/001-exchange-foundation/spec.md) · [Review packet](phase1-review.md)
+[Constitution 1.0.0](.specify/memory/constitution.md) · [Feature 001](spec/specs/001-exchange-foundation/spec.md) · [Review packet](phase1-review.md)
 
-This is a retrospective handoff of the existing implementation. No adoption,
-approval, merge or future service activation is implied. For precise selection
+Brett Heap ratified A, B and C on 2026-12-13. The [decision record](spec/openspec/changes/define-exchange-baseline/owner-ratification.md)
+limits the exception to the offline Phase 1 baseline. Phase 2 requires its own approval. For precise selection
 use the [feature quickstart](spec/specs/001-exchange-foundation/quickstart.md).
 The assembly contains a pinned Spec Kit core, project templates and the
 constitution. Select the feature under the spec component. Install no global

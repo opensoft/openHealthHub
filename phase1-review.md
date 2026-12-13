@@ -1,12 +1,12 @@
 # Feature 001 review packet
 
-**Disposition** Retrospective proposal for owner review. No ratification,
-merge, archive, admission or QA change is recorded.
+**Disposition** Brett Heap approved A, B and C on 2026-12-13. The one-time
+exception accepts this offline baseline. It grants no site access or Phase 2 implementation authority.
 
-## What is being reviewed
+## Ratified baseline
 
-- [Proposed constitution 1.0.0](.specify/memory/constitution.md) and the [project workflow](AGENTS.md).
-- [OpenSpec baseline](spec/openspec/changes/define-exchange-baseline/proposal.md) and its [explicit decision request](spec/openspec/changes/define-exchange-baseline/owner-ratification.md).
+- [Constitution 1.0.0](.specify/memory/constitution.md) and the [project workflow](AGENTS.md).
+- [OpenSpec baseline](spec/openspec/changes/define-exchange-baseline/proposal.md) and its [owner decision record](spec/openspec/changes/define-exchange-baseline/owner-ratification.md).
 - [Feature specification](spec/specs/001-exchange-foundation/spec.md), [clarifications](spec/specs/001-exchange-foundation/clarifications.md),
   [plan](spec/specs/001-exchange-foundation/plan.md), [tasks](spec/specs/001-exchange-foundation/tasks.md) and [traceability](spec/specs/001-exchange-foundation/traceability.md).
 - [Original implementation](https://github.com/opensoft/openHealthHub-code/commit/e6c68528abd8e6371f6c588c86e3baa928c9d0c8) and [new test evidence](spec/specs/001-exchange-foundation/evidence.md).
@@ -44,9 +44,7 @@ contracts. Recheck any additional host-specific rules before claiming full
 process compliance. No historical test-first or independent review evidence
 was recovered.
 
-New branch review and admission remain outstanding. A reviewer should check
-the explicit distinction between proposed service behavior and the tested
-offline evidence, the retrospective exception, and the decision record. A
-reviewer must not approve site traffic with this packet. Re-pin the spec leg
-if a merge changes its SHA. The current assembly and both applications stay
-unchanged until a separate merge decision.
+The owner accepted the missing historical sequence for 001 only. GitHub review
+and admission remain independent checks. The unbuilt service still needs its
+own proposal, test-first implementation and fresh validation. Preserve the
+native contract and code pins. Any site change requires a separate decision.
