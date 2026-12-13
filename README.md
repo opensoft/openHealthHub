@@ -48,3 +48,33 @@ The gate covers repository structure. Run OpenSpec validation and the compatibil
 ## Operating boundary
 
 Do not point these tests at live sites. No route change is implied by an assembly update. The planned service must operate independently of the Frappe administration interface. The first pilot uses isolated openChart and openPractice sites. A later read-only OpenEMR connector must establish its own source identity and evidence limitations. A deployment and any change to shared billing require a separate decision.
+
+## Spec Kit and OpenSpec
+
+[Constitution proposal](.specify/memory/constitution.md) · [Feature 001](spec/specs/001-exchange-foundation/spec.md) · [Review packet](phase1-review.md)
+
+This is a retrospective handoff of the existing implementation. No adoption,
+approval, merge or future service activation is implied. For precise selection
+use the [feature quickstart](spec/specs/001-exchange-foundation/quickstart.md).
+The assembly contains a pinned Spec Kit core, project templates and the
+constitution. Select the feature under the spec component. Install no global
+hooks. See [AGENTS.md](AGENTS.md) for the shared protocol entry points.
+
+Use the OpenSpec validator in a verified checkout of
+[openxFactory at 0d09ba7](https://github.com/opensoft/openxFactory/tree/0d09ba75110c7cb69ff273926ea4de66b6beb5e0).
+Run the following on a POSIX runner with Python, Git, Node and npm from the
+assembly with the checkout next to it. This validates the entire spec component
+against the 1.12.0 package and locked dependency graph. Windows can use a
+disposable container with the same validator inputs.
+
+```text
+python3 ../openxFactory/scripts/validate-openspec-cli-pin.py --repo ./spec --all --strict
+python3 scripts/check-phase1.py
+```
+
+The second command checks local links, core digests, file references and task
+coverage. Separately compare the stories, requirements, plan, tasks and
+constitution using the Spec Kit analyze skill. Report ambiguous language,
+duplicate requirements, missing coverage, inconsistent decisions and conflicts.
+Require a new analysis after material changes. Review and record any exceptions
+before advancement. Do not conflate documentary coverage with live proof.
