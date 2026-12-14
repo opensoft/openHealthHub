@@ -60,4 +60,5 @@ documentation workflow.
 Feature 002 follows [the route authorization plan](spec/specs/002-route-authorization/plan.md).
 Feature 003 follows [the durable delivery plan](spec/specs/003-durable-delivery/plan.md).
 Feature 004 follows [the exchange API plan](spec/specs/004-exchange-api/plan.md).
+Feature 005 follows [the exchange administration plan](spec/specs/005-exchange-administration/plan.md).
 <!-- SPECKIT END -->
