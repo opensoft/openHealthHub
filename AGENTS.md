@@ -55,3 +55,7 @@ The original 001 work predates these records. See the [recorded owner decisions]
 Do not use this historical ordering as a precedent. Do not change existing
 clinical routes, access, approvals or deployment settings as part of the
 documentation workflow.
+
+<!-- SPECKIT START -->
+Feature 002 follows [the route authorization plan](spec/specs/002-route-authorization/plan.md).
+<!-- SPECKIT END -->
