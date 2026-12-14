@@ -58,4 +58,5 @@ documentation workflow.
 
 <!-- SPECKIT START -->
 Feature 002 follows [the route authorization plan](spec/specs/002-route-authorization/plan.md).
+Feature 003 follows [the durable delivery plan](spec/specs/003-durable-delivery/plan.md).
 <!-- SPECKIT END -->
