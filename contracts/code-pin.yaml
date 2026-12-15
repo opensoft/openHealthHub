@@ -21,7 +21,7 @@ leg_role: code
 source_repository: opensoft/openHealthHub-code
 submodule_path: "code"
 
-commit: "c946225f54eba4bddab98bf0900fdd76f8569c57"
+commit: "6a811d0f4d1abb8d5d9a4b36a56d839a2edf69bd"
 revision_kind: commit
 
 digest_algorithm: sha256
@@ -36,7 +36,7 @@ digest_algorithm: sha256
 # <oid>`, so a leg's own pin moving is drift too.
 digest_definition: sorted-ls-tree-r-v1
 digests:
-  tree_sha256: "fa034b4ac40a28509a30fa550a4567380b65aaad05f81e51625b8dfa66b1ddc1"
+  tree_sha256: "d432ffc8186235df2b9e2798c504c55e0da68f7b8b04f62658b11b9bea6220ef"
 
 verify_pin: scripts/validate-pins.py
 resync_runbook: "README.md#the-lockstep-invariant"
