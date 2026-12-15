@@ -21,7 +21,7 @@ leg_role: code
 source_repository: opensoft/openHealthHub-code
 submodule_path: "code"
 
-commit: "68cca6064e9b44efd79aab58589c07e4c5d54ec9"
+commit: "c946225f54eba4bddab98bf0900fdd76f8569c57"
 revision_kind: commit
 
 digest_algorithm: sha256
