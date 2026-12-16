@@ -64,4 +64,5 @@ Feature 005 follows [the exchange administration plan](spec/specs/005-exchange-a
 Feature 006 follows [the OpenEMR assessment plan](spec/specs/006-openemr-read-assessment/plan.md).
 Feature 007 follows [the Frappe integration plan](spec/specs/007-frappe-integration/plan.md).
 Feature 008 follows [the administration screen plan](spec/specs/008-frappe-administration-screen/plan.md).
+Feature 009 follows [the participant opt-in plan](spec/specs/009-participant-opt-in/plan.md).
 <!-- SPECKIT END -->
