@@ -66,4 +66,5 @@ Feature 007 follows [the Frappe integration plan](spec/specs/007-frappe-integrat
 Feature 008 follows [the administration screen plan](spec/specs/008-frappe-administration-screen/plan.md).
 Feature 009 follows [the participant opt-in plan](spec/specs/009-participant-opt-in/plan.md).
 Feature 010 follows [the installed peer exchange plan](spec/specs/010-installed-peer-exchange/plan.md).
+Feature 011 follows [the recovery plan](spec/specs/011-exchange-recovery/plan.md).
 <!-- SPECKIT END -->
