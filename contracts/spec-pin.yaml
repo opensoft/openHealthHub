@@ -21,7 +21,7 @@ leg_role: spec
 source_repository: opensoft/openHealthHub-spec
 submodule_path: "spec"
 
-commit: "858b0579d3614e9048b00637e0264e208818774c"
+commit: "b5a253cdce06b813fb6ff5f4081872a52af9790e"
 revision_kind: commit
 
 digest_algorithm: sha256
