@@ -1,12 +1,32 @@
 # openHealthHub
 
-Standalone Rust exchange for clinical and billing workflows, with a separate Frappe administration app planned. **Phase 1 is an offline contract and compatibility baseline.** Existing openChart and openPractice sites remain directly connected.
+Standalone Rust exchange for clinical and billing workflows, with a separate Frappe administration app. **Phase 1 is an offline contract and compatibility baseline.** Existing openChart and openPractice sites remain directly connected.
 
 | Repository | Contents |
 | --- | --- |
 | [openHealthHub-spec](https://github.com/opensoft/openHealthHub-spec) | OpenSpec proposal, routing and lifecycle requirements, schemas, pinned source contracts and examples |
-| [openHealthHub-code](https://github.com/opensoft/openHealthHub-code) | Rust evidence checker, reference comparison and test driver |
+| [openHealthHub-code](https://github.com/opensoft/openHealthHub-code) | Rust service and checker, Frappe app, verification tools and operator package |
 | openHealthHub | Project manifest, pinned components, qualification instructions and evidence |
+
+## Phase 2 · private operations rehearsal
+
+Use the pinned [014 procedure](spec/specs/014-exchange-operations/quickstart.md),
+[operator guide](code/operations/operator.md) and
+[package instructions](code/README.md#private-operations-package).
+The offline checker exercises contracts. Installed qualification requires
+two synthetic tenants, a direct control and pinned private peer inputs.
+The [evidence matrix](spec/specs/014-exchange-operations/matrix.md) identifies
+the observation for each requirement. Check the [results](spec/specs/014-exchange-operations/evidence.md)
+and [owner record](spec/openspec/changes/verify-exchange-operations/decision.md)
+for exact revisions and limitations.
+
+After all entry gates and independent approval checks, run the following
+from the clean 0.14.0 release directory with the declared prerequisites.
+
+`python3 -IB intake.py "$PEERS" < approval.json`
+
+This exercise supplies no site acceptance or deployment permission.
+OpenEMR 8.6.0 remains ineligible. Leave QA, real sites and billing unchanged.
 
 ## Reproduce Phase 1
 
@@ -47,14 +67,14 @@ The gate covers repository structure. Run OpenSpec validation and the compatibil
 
 ## Operating boundary
 
-Do not point these tests at live sites. No route change is implied by an assembly update. The planned service must operate independently of the Frappe administration interface. The first pilot uses isolated openChart and openPractice sites. A later read-only OpenEMR connector must establish its own source identity and evidence limitations. A deployment and any change to shared billing require a separate decision.
+Do not point these tests at live sites. No route change is implied by an assembly update. The service operates independently of the Frappe administration interface. The synthetic pilot uses isolated openChart and openPractice sites. A deployment and any change to shared billing require a separate decision.
 
 ## Spec Kit and OpenSpec
 
 [Constitution 1.0.0](.specify/memory/constitution.md) · [Feature 001](spec/specs/001-exchange-foundation/spec.md) · [Review packet](phase1-review.md)
 
 Brett Heap ratified A, B and C on 2026-12-13. The [decision record](spec/openspec/changes/define-exchange-baseline/owner-ratification.md)
-limits the exception to the offline Phase 1 baseline. Phase 2 requires its own approval. For precise selection
+limits the exception to the offline Phase 1 baseline. Phase 2 has separate feature decisions. For precise selection
 use the [feature quickstart](spec/specs/001-exchange-foundation/quickstart.md).
 The assembly contains a pinned Spec Kit core, project templates and the
 constitution. Select the feature under the spec component. Install no global
