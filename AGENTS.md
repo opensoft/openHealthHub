@@ -68,4 +68,5 @@ Feature 009 follows [the participant opt-in plan](spec/specs/009-participant-opt
 Feature 010 follows [the installed peer exchange plan](spec/specs/010-installed-peer-exchange/plan.md).
 Feature 011 follows [the recovery plan](spec/specs/011-exchange-recovery/plan.md).
 Feature 012 follows [the offline distribution plan](spec/specs/012-exchange-package/plan.md).
+Feature 013 follows [the upgrade and rollback plan](spec/specs/013-exchange-upgrades/plan.md).
 <!-- SPECKIT END -->
