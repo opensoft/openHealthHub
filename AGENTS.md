@@ -70,4 +70,5 @@ Feature 011 follows [the recovery plan](spec/specs/011-exchange-recovery/plan.md
 Feature 012 follows [the offline distribution plan](spec/specs/012-exchange-package/plan.md).
 Feature 013 follows [the upgrade and rollback plan](spec/specs/013-exchange-upgrades/plan.md).
 Feature 014 follows [the operator acceptance plan](spec/specs/014-exchange-operations/plan.md).
+Feature 015 follows [the persistent deployment plan](spec/specs/015-persistent-deployment-profile/plan.md).
 <!-- SPECKIT END -->
