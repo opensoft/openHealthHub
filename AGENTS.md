@@ -71,4 +71,5 @@ Feature 012 follows [the offline distribution plan](spec/specs/012-exchange-pack
 Feature 013 follows [the upgrade and rollback plan](spec/specs/013-exchange-upgrades/plan.md).
 Feature 014 follows [the operator acceptance plan](spec/specs/014-exchange-operations/plan.md).
 Feature 015 follows [the persistent deployment plan](spec/specs/015-persistent-deployment-profile/plan.md).
+Feature 018 follows [the consent and reconciliation plan](spec/specs/018-consent-reconciliation/plan.md).
 <!-- SPECKIT END -->
