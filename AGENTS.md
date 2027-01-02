@@ -72,4 +72,5 @@ Feature 013 follows [the upgrade and rollback plan](spec/specs/013-exchange-upgr
 Feature 014 follows [the operator acceptance plan](spec/specs/014-exchange-operations/plan.md).
 Feature 015 follows [the persistent deployment plan](spec/specs/015-persistent-deployment-profile/plan.md).
 Feature 016 follows [the current peer qualification plan](spec/specs/016-current-peer-qualification/plan.md).
+The 016 Integration Preview follows [the ratified preview plan](spec/specs/016-current-peer-qualification/preview/plan.md).
 <!-- SPECKIT END -->
